@@ -1,0 +1,2 @@
+[console_scripts]
+mcpserver = mcpserver.__main__:main
